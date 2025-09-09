@@ -1,0 +1,9 @@
+1. calculate a goodness metric
+2. use your prompting strategy to get a mark from llm
+3. if the marks are similar. they match or dont match.
+4. study chain of thought
+5. connect the api with the project
+6. improve the match percentage
+7. 20 cot 
+8. tabular thought
+9. 
